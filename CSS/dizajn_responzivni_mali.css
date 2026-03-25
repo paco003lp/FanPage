@@ -1,0 +1,21 @@
+
+
+
+
+
+
+
+@media (max-width: 399px) {
+
+  body {
+    font-size: 14px;
+  }
+  .container {
+    padding: 10px;
+	max-width: 100%
+	margin: 0 auto;
+  }
+  .element {
+    margin-bottom: 5px;
+  }
+}

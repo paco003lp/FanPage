@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Obrazac</title>
+		<meta name="author" content="Patrik Crnčić">
+		<meta name="date" content="18.4.2023.">
+		<meta name="keywords" content="cause">
+		<meta charset="utf-8">
+		<meta name="description" content="18 sata">
+		<link rel="stylesheet" type="text/css" href="../CSS/dizajn.css">
+		<link rel="stylesheet" type="text/css" href="../CSS/dizajn_ispis.css" media="print">
+		<link rel="stylesheet" href="CSS/dizajn_responzivni_mali.css">
+		<link rel="stylesheet" href="CSS/dizajn_responzivni_srednji.css">
+</head>
+
+<body>
+	<header>
+		<h6>Just Cause 3</h6>
+		<div class="logo">
+			<a href="../index.html"><img src="../Dokumenti/Slike/lo.jpg" alt="Just Cause 3 Logo"></a>
+        </div>
+		<nav> 
+			<ul>
+                <li><a href="../index.html">Početna</a></li>
+                <li><a href="../Dokumentacija/o_autoru.html">Autor</a></li>
+                <li><a href="../Dokumentacija/dokumentacija.html">Dokumentacija</a></li>
+            </ul>
+		</nav>
+	</header>
+	<h1>Vlastiti Obrazac</h1>
+
+<form  action="https://spider.foi.hr/UWT/materijali/ispis_forme.php" method="POST">
+  <fieldset>
+    <legend>Informacije o igraču</legend>
+    <label for="ime">Ime:</label>
+    <input type="text" id="ime" name="ime" required><br>
+    
+    <label for="prezime">Prezime:</label>
+    <input type="text" id="prezime" name="prezime" required><br>
+    
+    <label for="dob">Datum rođenja:</label>
+    <input type="date" id="dob" name="dob" required><br>
+    
+    <label for="spol">Spol:</label>
+    <select id="spol" name="spol">
+      <option value="m">Muški</option>
+      <option value="ž">Ženski</option>
+      <option value="n">Neodređeno</option>
+    </select><br>
+  </fieldset>
+  
+  <fieldset>
+    <legend>Opcije igre</legend>
+    <label for="platforma">Platforma:</label>
+    <select id="platforma" name="platforma">
+      <option value="pc">PC</option>
+      <option value="ps4">PlayStation 4</option>
+      <option value="xb1">Xbox One</option>
+    </select><br>
+    
+    <label>Odaberite tip misija:</label><br>
+    <input type="checkbox" id="misija1" name="misija[]" value="borba"> <label for="misija1">Borba</label><br>
+    <input type="checkbox" id="misija2" name="misija[]" value="utrka"> <label for="misija2">Utrka</label><br>
+    <input type="checkbox" id="misija3" name="misija[]" value="izvidnica"> <label for="misija3">Izvidnica</label><br>
+    
+    <label for="tezina">Težina igre:</label><br>
+    <input type="radio" id="lako" name="tezina" value="lako"> <label for="lako">Lako</label><br>
+    <input type="radio" id="srednje" name="tezina" value="srednje"> <label for="srednje">Srednje</label><br>
+    <input type="radio" id="tesko" name="tezina" value="teško"> <label for="tesko">Teško</label><br>
+  </fieldset>
+  
+  <input type="submit" value="Pošalji">
+</form>
+
+	<footer id="podnožje">
+		<address>
+		
+		<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank">
+		<img src="../Dokumenti/Slike/cc.png" alt="CCBY2" height="50"/></a>
+		<p> &copy; 2023. Patrik Crnčić </p>
+		<a href="https://validator.w3.org/"><img src="https://spider.foi.hr/OWT/materijali/slike/HTML5.png" alt="CCBY2" height="50"/></a>
+		
+		</address>
+	</footer>
+	</body>
+</html>

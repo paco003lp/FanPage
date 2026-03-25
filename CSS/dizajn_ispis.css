@@ -1,0 +1,20 @@
+@media print {
+  body {
+    color: black !important;
+    background-color: white !important;
+    font-family: "Times New Roman", serif !important;
+    font-size: 12pt !important;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    text-align: center;
+  }
+
+  p {
+    text-align: justify;
+  }
+
+  video, img, form {
+    display: none;
+  }
+}
